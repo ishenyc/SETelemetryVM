@@ -1,0 +1,49 @@
+{
+  "schema": "se-telemetry-device-surface-catalog.v1",
+  "common": {
+    "cookie_support": "true",
+    "do_not_track": "false",
+    "plugin_surface": "PDF Viewer,internal-pdf-viewer,application/pdf,pdf++text/pdf,pdf, Chrome PDF Viewer,internal-pdf-viewer,application/pdf,pdf++text/pdf,pdf, Chromium PDF Viewer,internal-pdf-viewer,application/pdf,pdf++text/pdf,pdf, Microsoft Edge PDF Viewer,internal-pdf-viewer,application/pdf,pdf++text/pdf,pdf, WebKit built-in PDF,internal-pdf-viewer,application/pdf,pdf++text/pdf,pdf",
+    "touch_support": "false",
+    "storage_surface": "sessionStorage-disabled, localStorage-disabled",
+    "navigator_languages_projection": "primary_language_only",
+    "screen_avail_height_adjustment": -38,
+    "font_bitset": "1100111100000000100110111100000000000011001000010111111",
+    "graphics_configuration": "",
+    "flash_version": "",
+    "ad_blocker": "false",
+    "canvas_md5": "3d958044457bd63f2a6ab8180ae4555d",
+    "document_keys": [
+      "location"
+    ],
+    "navigator_keys": []
+  },
+  "engine_overrides": {
+    "cs": {
+      "storage_surface": "sessionStorage-enabled, localStorage-enabled"
+    },
+    "oaics": {
+      "storage_surface": "sessionStorage-disabled, localStorage-disabled"
+    }
+  },
+  "families": {
+    "chromium-macos-132": {
+      "profile": true
+    },
+    "chromium-macos-135": {
+      "profile": true
+    },
+    "chromium-macos-139": {
+      "profile": true
+    },
+    "chromium-macos-142": {
+      "profile": true
+    },
+    "chromium-macos-148": {
+      "profile": true
+    },
+    "google-chrome-macos-151": {
+      "profile": true
+    }
+  }
+}

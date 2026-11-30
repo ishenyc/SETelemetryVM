@@ -1,0 +1,157 @@
+{
+    "schema": "se-telemetry-event-schema-catalog.v1",
+    "definitions": {
+        "payment_pages.link.init": {
+            "browser_storage_strategies": "?string"
+        },
+        "payment_pages.funnel.completed": {
+            "funnel_event": "string",
+            "funnel_event_elapsed_time": "wire_number"
+        },
+        "payment_pages.submit_button.enabled": {},
+        "payment_pages.captcha.passive.consume_token": {
+            "source": "string",
+            "site_key": "?string",
+            "radar_session_id": "?string"
+        },
+        "payment_pages.submit_payment": {
+            "payment_method_type": "?string",
+            "submit_mode": "?string"
+        },
+        "payment_pages.confirm_payment_page.success": {
+            "currency": "?string",
+            "id": "?string",
+            "payment_method_type": "?string",
+            "submit_mode": "?string",
+            "used_default_payment_method": "?wire_bool"
+        },
+        "payment_pages.poll_payment_page": {},
+        "payment_pages.poll_payment_page.success": {
+            "state": "string"
+        },
+        "payment_pages.retrieve_payment_page.success": {
+            "livemode": "?wire_bool",
+            "payment_intent_id": "?string",
+            "country_code": "?string",
+            "background_color": "?string",
+            "button_color": "?string"
+        },
+        "payment_pages.retrieve_payment_page": {},
+        "payment_pages.retrieve_payment_page.error": {
+            "error": "object"
+        },
+        "payment_pages.update_payment_page": {
+            "promotion_code": "?string",
+            "update_type": "?string",
+            "fee_coverage_opted_in": "?wire_bool"
+        },
+        "payment_pages.update_payment_page.success": {},
+        "payment_pages.update_payment_page.error": {
+            "error": "object"
+        },
+        "payment_pages.create_payment_method.success": {
+            "payment_method_type": "?string"
+        },
+        "payment_pages.create_payment_method.error": {
+            "error": "object"
+        },
+        "payment_pages.submit_payment.confirmed": {
+            "payment_intent_id": "?string",
+            "should_create_purchase_protection": "?wire_bool"
+        },
+        "payment_pages.payment_page_experiment_assignments_retrieved": {},
+        "elements.controller.load": {
+            "controller_count": "wire_number",
+            "key_decodable": "wire_bool",
+            "has_link_auth": "wire_bool"
+        },
+        "elements.create": {
+            "options": "object",
+            "element": "string",
+            "element_id": "string"
+        },
+        "elements.elements": {
+            "options": "object",
+            "stripeJsOptions": "object"
+        },
+        "elements.mount": {
+            "element": "string",
+            "element_id": "string",
+            "is_mounted_in_iframe": "wire_bool",
+            "can_access_top": "wire_bool",
+            "iframe_nesting_depth": "wire_number",
+            "has_srcdoc_ancestor": "wire_bool"
+        },
+        "elements.retrieve_elements_session.success": {
+            "object_id": "string",
+            "object_kind": "string",
+            "object_type": "?string",
+            "object_livemode": "wire_bool",
+            "experiments": "object"
+        },
+        "elements.event.ready": {
+            "elements_group_id": "string",
+            "element": "string",
+            "element_id": "string"
+        },
+        "elements.create_confirmation_token_with_elements": {
+            "auto_logged": "wire_bool"
+        },
+        "elements.create_confirmation_token.success": {
+            "object_id": "string",
+            "object_kind": "string",
+            "object_type": "string",
+            "object_livemode": "wire_bool",
+            "payment_method_type": "string"
+        },
+        "elements.get_element_confirming_payment": {
+            "auto_logged": "wire_bool"
+        },
+        "elements.validate_elements": {
+            "auto_logged": "wire_bool"
+        },
+        "elements.confirm_payment_intent": {
+            "auto_logged": "wire_bool"
+        },
+        "elements.confirm_payment_intent.success": {
+            "object_id": "string",
+            "object_kind": "string",
+            "object_type": "string",
+            "object_livemode": "wire_bool",
+            "payment_method_type": "string"
+        },
+        "elements.confirm_payment_intent.server_error": {
+            "error": "object"
+        },
+        "elements.handle_next_action.payment.try_next_action": {
+            "nextActionType": "string",
+            "renderNextActionUxIfApplicable": "wire_bool"
+        },
+        "elements.captcha.passive.consume_token": {
+            "source": "string",
+            "site_key": "?string"
+        },
+        "elements.confirmation_timings": {
+            "total_duration": "wire_number",
+            "pre_api_duration": "wire_number",
+            "api_duration": "wire_number",
+            "post_api_duration": "wire_number",
+            "next_action_duration": "wire_number"
+        },
+        "rum.stripejs": {
+            "tokenType": "string",
+            "url": "string",
+            "status": "wire_number",
+            "start": "wire_number",
+            "end": "wire_number",
+            "version": "number"
+        },
+        "schema_violation": {
+            "violating_event_name": "string",
+            "issue_count": "wire_number"
+        },
+        "logger.abnormal_event_volume": {
+            "abnormal_event_name": "string"
+        }
+    }
+}

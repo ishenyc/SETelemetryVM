@@ -1,0 +1,16 @@
+{
+  "schema": "se-telemetry-runtime.v1",
+  "runtime": "generic-core-v1",
+  "status": "generic_core",
+  "engines": ["cs", "oaics"],
+  "surfaces": {
+    "single": "https://r.stripe.com/0",
+    "batch": "https://r.stripe.com/b",
+    "device": "https://m.stripe.com/6"
+  },
+  "device_origin": "https://m.stripe.network",
+  "radar_origin": "https://js.stripe.com",
+  "activity_model": "family_seeded_static",
+  "protocol_core_complete": true,
+  "remote_acceptance_proven": false
+}

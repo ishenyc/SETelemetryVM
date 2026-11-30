@@ -1,0 +1,337 @@
+{
+  "schema": "se-telemetry-activity-catalog.v1",
+  "representation": "family_seeded_static",
+  "source_rules": {
+    "listener_delay_min_ms": 2000,
+    "listener_delay_jitter_max_ms": 500,
+    "stripe_api_call_is_qualified_v2_trigger": true,
+    "v2_and_final_snapshots_are_independent": true,
+    "family_projection_changes_browser_surface_not_human_identity": true
+  },
+  "families": {
+    "chromium-macos-132": {
+      "cs": {
+        "mouse_v2_latencies": [
+          3477,
+          448,
+          17,
+          516,
+          9,
+          10,
+          7,
+          8,
+          9,
+          8
+        ],
+        "mouse_final_latencies": [
+          3477,
+          448,
+          17,
+          516,
+          9,
+          10,
+          7,
+          8,
+          9,
+          8
+        ]
+      },
+      "oaics": {
+        "mouse_v2_latencies": [
+          2658,
+          6,
+          11,
+          7,
+          7,
+          10,
+          7,
+          9,
+          7,
+          9
+        ],
+        "mouse_final_latencies": [
+          2658,
+          6,
+          11,
+          7,
+          7,
+          10,
+          7,
+          9,
+          7,
+          9
+        ]
+      }
+    },
+    "chromium-macos-135": {
+      "cs": {
+        "mouse_v2_latencies": [
+          3481,
+          446,
+          18,
+          514,
+          10,
+          9,
+          8,
+          8,
+          9,
+          8
+        ],
+        "mouse_final_latencies": [
+          3481,
+          446,
+          18,
+          514,
+          10,
+          9,
+          8,
+          8,
+          9,
+          8
+        ]
+      },
+      "oaics": {
+        "mouse_v2_latencies": [
+          2661,
+          7,
+          10,
+          8,
+          7,
+          9,
+          8,
+          9,
+          7,
+          9
+        ],
+        "mouse_final_latencies": [
+          2661,
+          7,
+          10,
+          8,
+          7,
+          9,
+          8,
+          9,
+          7,
+          9
+        ]
+      }
+    },
+    "chromium-macos-139": {
+      "cs": {
+        "mouse_v2_latencies": [
+          3474,
+          451,
+          16,
+          518,
+          9,
+          10,
+          7,
+          9,
+          8,
+          9
+        ],
+        "mouse_final_latencies": [
+          3474,
+          451,
+          16,
+          518,
+          9,
+          10,
+          7,
+          9,
+          8,
+          9
+        ]
+      },
+      "oaics": {
+        "mouse_v2_latencies": [
+          2655,
+          6,
+          12,
+          7,
+          8,
+          9,
+          7,
+          10,
+          7,
+          8
+        ],
+        "mouse_final_latencies": [
+          2655,
+          6,
+          12,
+          7,
+          8,
+          9,
+          7,
+          10,
+          7,
+          8
+        ]
+      }
+    },
+    "chromium-macos-142": {
+      "cs": {
+        "mouse_v2_latencies": [
+          3477,
+          448,
+          17,
+          516,
+          9,
+          10,
+          7,
+          8,
+          9,
+          8
+        ],
+        "mouse_final_latencies": [
+          3477,
+          448,
+          17,
+          516,
+          9,
+          10,
+          7,
+          8,
+          9,
+          8
+        ]
+      },
+      "oaics": {
+        "mouse_v2_latencies": [
+          2658,
+          6,
+          11,
+          7,
+          7,
+          10,
+          7,
+          9,
+          7,
+          9
+        ],
+        "mouse_final_latencies": [
+          2658,
+          6,
+          11,
+          7,
+          7,
+          10,
+          7,
+          9,
+          7,
+          9
+        ]
+      }
+    },
+    "chromium-macos-148": {
+      "cs": {
+        "mouse_v2_latencies": [
+          3479,
+          447,
+          17,
+          515,
+          9,
+          11,
+          7,
+          8,
+          8,
+          9
+        ],
+        "mouse_final_latencies": [
+          3479,
+          447,
+          17,
+          515,
+          9,
+          11,
+          7,
+          8,
+          8,
+          9
+        ]
+      },
+      "oaics": {
+        "mouse_v2_latencies": [
+          2660,
+          6,
+          10,
+          8,
+          7,
+          10,
+          7,
+          8,
+          8,
+          9
+        ],
+        "mouse_final_latencies": [
+          2660,
+          6,
+          10,
+          8,
+          7,
+          10,
+          7,
+          8,
+          8,
+          9
+        ]
+      }
+    },
+    "google-chrome-macos-151": {
+      "cs": {
+        "mouse_v2_latencies": [
+          3475,
+          449,
+          18,
+          515,
+          10,
+          9,
+          8,
+          7,
+          9,
+          8
+        ],
+        "mouse_final_latencies": [
+          3475,
+          449,
+          18,
+          515,
+          10,
+          9,
+          8,
+          7,
+          9,
+          8
+        ]
+      },
+      "oaics": {
+        "mouse_v2_latencies": [
+          2657,
+          7,
+          11,
+          7,
+          8,
+          9,
+          7,
+          9,
+          8,
+          8
+        ],
+        "mouse_final_latencies": [
+          2657,
+          7,
+          11,
+          7,
+          8,
+          9,
+          7,
+          9,
+          8,
+          8
+        ]
+      }
+    }
+  }
+}
